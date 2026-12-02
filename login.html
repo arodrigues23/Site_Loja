@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Entre ou crie sua conta na VAZIO Streetwear.">
+<title>Entrar · VAZIO</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect width='10' height='10' fill='%230a0a0a'/%3E%3Ccircle cx='5' cy='5' r='2' fill='%23b6ff1f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil+Display:wght@700;900&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="authPage">
+<header>
+  <div class="bar">
+    <a class="logo st" href="index.html">VAZIO<span>.</span></a>
+    <div class="tools"><a class="iconBtn" href="index.html">Voltar à loja</a></div>
+  </div>
+</header>
+
+<main class="authMain band">
+  <section class="authCard" aria-labelledby="authTitle">
+    <h1 class="st" id="authTitle">Entrar</h1>
+
+    <div class="tabs" role="tablist" aria-label="Acesso">
+      <button role="tab" id="tabLogin" aria-selected="true" aria-controls="formLogin" type="button">Entrar</button>
+      <button role="tab" id="tabReg" aria-selected="false" aria-controls="formReg" type="button" tabindex="-1">Criar conta</button>
+    </div>
+
+    <p class="simNote">Simulação: as contas ficam salvas só neste navegador. Não use uma senha real.</p>
+    <p class="okMsg" id="msg" role="status" hidden></p>
+
+    <form id="formLogin" class="co" role="tabpanel" aria-labelledby="tabLogin" novalidate>
+      <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+      <label>Senha<input name="senha" type="password" required autocomplete="current-password"></label>
+      <p class="err" id="errLogin" aria-live="polite"></p>
+      <button class="btn solid" type="submit">Entrar</button>
+      <p class="swap">Ainda não tem conta? <button class="linkBtn" type="button" data-go="reg">Criar conta</button></p>
+    </form>
+
+    <form id="formReg" class="co" role="tabpanel" aria-labelledby="tabReg" novalidate hidden>
+      <label>Nome<input name="nome" required autocomplete="name"></label>
+      <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
+      <label>Senha (mínimo 6 caracteres)<input name="senha" type="password" required minlength="6" autocomplete="new-password"></label>
+      <label>Confirmar senha<input name="conf" type="password" required autocomplete="new-password"></label>
+      <p class="err" id="errReg" aria-live="polite"></p>
+      <button class="btn solid" type="submit">Criar conta</button>
+      <p class="swap">Já tem conta? <button class="linkBtn" type="button" data-go="login">Entrar</button></p>
+    </form>
+
+    <div class="success" id="success" role="status" hidden>
+      <h2 class="st">Login realizado com sucesso</h2>
+      <p id="welcome"></p>
+      <div class="successBtns">
+        <a class="btn solid" href="index.html">Ir para a loja</a>
+        <button class="btn" id="logout" type="button">Sair</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="login.js"></script>
+</body>
+</html>
