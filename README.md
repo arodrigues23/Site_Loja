@@ -188,5 +188,5 @@ Limpar os dados do navegador apaga tudo isso.
 8. Alterne entre o modo claro e o escuro.
 9. Abra o site no celular.
 
-10. ## Acesso ao site:
-11. https://arodrigues23.github.io/Site_Loja/
+## Acesso ao site:
+https://arodrigues23.github.io/Site_Loja/
